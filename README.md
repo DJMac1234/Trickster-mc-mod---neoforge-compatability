@@ -1,4 +1,10 @@
 # Trickster-mc-mod---neoforge-compatability
+
+THE ARS CASTING ZIP USES MY MOD ADDON TO ALLOW FOR TRICKSTER WAND TO USE ARS SPELLS. IN THAT MODPACK, THERE ARE A FEW OTHER ARS ADDONS AND GENERAL USE MODS
+
+IN THAT MODPACK, ARS SPELL BOOKS AND ITEMS DISABLED TO SOELY RELY ON TRICKSTER.
+
+
 Unofficial Sinytra Connector compatibility base instance for running Trickster 2.0.0-beta.60 on NeoForge 1.21.1.
 
 This is a simple mod(pack - kinda) that I made in a couple of hours - with a lot of trial and error.
